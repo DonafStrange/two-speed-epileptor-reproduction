@@ -1,0 +1,10 @@
+# Python 3.12 (venv named gnn_env in the repository root; the notebooks call gnn_env/bin/python): reading EDF / BrainVision data, scoring, robustness inputs, figures; always run with python -I
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+mne
+openpyxl
+nbclient
+ipykernel

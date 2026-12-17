@@ -1,0 +1,219 @@
+[
+ {
+  "path": "dataset_description.json",
+  "size": 496,
+  "checksum_algorithm": "sha256",
+  "checksum": "26c9b32db92cbe2c75c6cae50019ea088202eef1be68db8ca2b136cfb13b3704",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file dataset_description.json"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/ses-01/VEPhypothesis/parameters/sub-001_epileptor_parameters_run-01.tsv",
+  "size": 6177,
+  "checksum_algorithm": "sha256",
+  "checksum": "12c88ba82c9c24339665200bc2a9f1580cf25ec2d4bc8f7ec56c10d6a4356366",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-001/ses-01/VEPhypothesis/parameters/sub-001_epileptor_parameters_run-01.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/ses-01/VEPhypothesis/parameters/sub-001_epileptor_parameters_run-02.tsv",
+  "size": 5907,
+  "checksum_algorithm": "sha256",
+  "checksum": "498176fed3378d455bdb5ec6c3facdd5043233a9269679f6ad839c7622832659",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-001/ses-01/VEPhypothesis/parameters/sub-001_epileptor_parameters_run-02.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/ses-01/VEPhypothesis/parameters/sub-001_simulator_parameters_run-01.tsv",
+  "size": 208,
+  "checksum_algorithm": "sha256",
+  "checksum": "f35d125e4af5259d8c9b3d5a4c65886a9970ed27c585c4aec4b60fd46c1fa80f",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-001/ses-01/VEPhypothesis/parameters/sub-001_simulator_parameters_run-01.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/ses-01/VEPhypothesis/parameters/sub-001_simulator_parameters_run-02.tsv",
+  "size": 202,
+  "checksum_algorithm": "sha256",
+  "checksum": "9423911b9abd6655151c512b60e165423e14b654a8ce7f8ce01afe21e492dfc1",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-001/ses-01/VEPhypothesis/parameters/sub-001_simulator_parameters_run-02.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_connectome.zip",
+  "size": 280766,
+  "checksum_algorithm": "sha256",
+  "checksum": "3b3efd39b2ac59bb2426a229b32bf9552003fef257de218cada996abb39d9a56",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-001/struct/sub-001_connectome.zip"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_connectome/areas.txt",
+  "size": 1248,
+  "checksum_algorithm": "sha256",
+  "checksum": "852589c072ee19d79ed16d81500dd49752d7da212b04247281634315152569a5",
+  "source": "unzipped locally from derivatives/tvb/sub-001/struct/sub-001_connectome.zip (not a separate download)"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_connectome/average_orientations.txt",
+  "size": 2670,
+  "checksum_algorithm": "sha256",
+  "checksum": "064a8b1ede60ebe4d29b07a7fb6d1201bc6edc98c52b60c14048af2253aceb67",
+  "source": "unzipped locally from derivatives/tvb/sub-001/struct/sub-001_connectome.zip (not a separate download)"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_connectome/centres.txt",
+  "size": 8085,
+  "checksum_algorithm": "sha256",
+  "checksum": "5fd966bea77dbf8b5030691329218b232515264d27a41cdc0cb74ab87bf6c25c",
+  "source": "unzipped locally from derivatives/tvb/sub-001/struct/sub-001_connectome.zip (not a separate download)"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_connectome/cortical.txt",
+  "size": 324,
+  "checksum_algorithm": "sha256",
+  "checksum": "5e1b008b7deae40dfc2cc36815f24a3edf56c2a77db4d8b0d84b096bfe755050",
+  "source": "unzipped locally from derivatives/tvb/sub-001/struct/sub-001_connectome.zip (not a separate download)"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_connectome/tract_lengths.txt",
+  "size": 192192,
+  "checksum_algorithm": "sha256",
+  "checksum": "faeec27843276c5feedaaa35090f4019f1167334ce9e041725679ade36c891f7",
+  "source": "unzipped locally from derivatives/tvb/sub-001/struct/sub-001_connectome.zip (not a separate download)"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_connectome/volumes.txt",
+  "size": 1290,
+  "checksum_algorithm": "sha256",
+  "checksum": "f6cb8c2e140c257e4f5425f2d4163e77a15b868ce91e358b543e00921c79fecb",
+  "source": "unzipped locally from derivatives/tvb/sub-001/struct/sub-001_connectome.zip (not a separate download)"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_connectome/weights.txt",
+  "size": 74213,
+  "checksum_algorithm": "sha256",
+  "checksum": "97cf93c051bc7f16865c948ab38f45010b7475f9395e558b7030744f558a8b61",
+  "source": "unzipped locally from derivatives/tvb/sub-001/struct/sub-001_connectome.zip (not a separate download)"
+ },
+ {
+  "path": "derivatives/tvb/sub-001/struct/sub-001_gain.txt",
+  "size": 652050,
+  "checksum_algorithm": "sha256",
+  "checksum": "610b0fc35a06108bc6331d396beb95ce895fcd41f004f5dbf3ba8fdef4678c62",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-001/struct/sub-001_gain.txt"
+ },
+ {
+  "path": "derivatives/tvb/sub-005/ses-01/VEPhypothesis/parameters/sub-005_epileptor_parameters_run-01.tsv",
+  "size": 6517,
+  "checksum_algorithm": "sha256",
+  "checksum": "8c809c5a52ba3c904e89fa25f6f27ecb8889eb5fcb8f6d798b0263fc66e551e2",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-005/ses-01/VEPhypothesis/parameters/sub-005_epileptor_parameters_run-01.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-005/ses-01/VEPhypothesis/parameters/sub-005_epileptor_parameters_run-02.tsv",
+  "size": 6813,
+  "checksum_algorithm": "sha256",
+  "checksum": "6a50135f437869899e29e9de8f3ab49df73125b249f1b8583168b8ceabb1b0b7",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-005/ses-01/VEPhypothesis/parameters/sub-005_epileptor_parameters_run-02.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-005/ses-01/VEPhypothesis/parameters/sub-005_simulator_parameters_run-01.tsv",
+  "size": 210,
+  "checksum_algorithm": "sha256",
+  "checksum": "bed6958032afa2c2c1c16889ea7852a3e52391c2a419b37cc4f1e50408922ad1",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-005/ses-01/VEPhypothesis/parameters/sub-005_simulator_parameters_run-01.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-005/ses-01/VEPhypothesis/parameters/sub-005_simulator_parameters_run-02.tsv",
+  "size": 210,
+  "checksum_algorithm": "sha256",
+  "checksum": "458f8fa3d3f5fb4001e4ab4f5c99c1d6b51d18ce820d461f170c11a5a271a052",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-005/ses-01/VEPhypothesis/parameters/sub-005_simulator_parameters_run-02.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-005/struct/sub-005_connectome.zip",
+  "size": 285546,
+  "checksum_algorithm": "sha256",
+  "checksum": "e88b0c52f10d95a2cee73a5dca2c953678a84ed144fda2b457dba0bcf05e0bb8",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-005/struct/sub-005_connectome.zip"
+ },
+ {
+  "path": "derivatives/tvb/sub-005/struct/sub-005_gain.txt",
+  "size": 1000350,
+  "checksum_algorithm": "sha256",
+  "checksum": "9f8f129f1a2ec23f69bdad66409afe8dd75fcb5a13e834753e93c5b6b782665a",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-005/struct/sub-005_gain.txt"
+ },
+ {
+  "path": "derivatives/tvb/sub-012/ses-01/VEPhypothesis/parameters/sub-012_epileptor_parameters_run-01.tsv",
+  "size": 6415,
+  "checksum_algorithm": "sha256",
+  "checksum": "d95762bf1b75e621c0d19db830216a112619767ea03b9245eb1f58f11b5cb234",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-012/ses-01/VEPhypothesis/parameters/sub-012_epileptor_parameters_run-01.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-012/ses-01/VEPhypothesis/parameters/sub-012_epileptor_parameters_run-02.tsv",
+  "size": 6501,
+  "checksum_algorithm": "sha256",
+  "checksum": "d07735332340a87c82629060410a6427d316fed58e18663c776f58a5eea7a9c1",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-012/ses-01/VEPhypothesis/parameters/sub-012_epileptor_parameters_run-02.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-012/ses-01/VEPhypothesis/parameters/sub-012_simulator_parameters_run-01.tsv",
+  "size": 211,
+  "checksum_algorithm": "sha256",
+  "checksum": "628b38c2678872fcc97ce137117d27c6d136affc45d5c6b00bd9c1381518d5a0",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-012/ses-01/VEPhypothesis/parameters/sub-012_simulator_parameters_run-01.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-012/ses-01/VEPhypothesis/parameters/sub-012_simulator_parameters_run-02.tsv",
+  "size": 211,
+  "checksum_algorithm": "sha256",
+  "checksum": "628b38c2678872fcc97ce137117d27c6d136affc45d5c6b00bd9c1381518d5a0",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-012/ses-01/VEPhypothesis/parameters/sub-012_simulator_parameters_run-02.tsv"
+ },
+ {
+  "path": "derivatives/tvb/sub-012/struct/sub-012_connectome.zip",
+  "size": 288389,
+  "checksum_algorithm": "sha256",
+  "checksum": "c69157224b1af52f7438357ec59eadbbb3d40645692f3cf27de7fbfb9780e17a",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-012/struct/sub-012_connectome.zip"
+ },
+ {
+  "path": "derivatives/tvb/sub-012/struct/sub-012_gain.txt",
+  "size": 891000,
+  "checksum_algorithm": "sha256",
+  "checksum": "e101a67dbd85969b8eaeca629e0bcbcb2c644f77d043e4849f23afe5f6b15327",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file derivatives/tvb/sub-012/struct/sub-012_gain.txt"
+ },
+ {
+  "path": "participants.tsv",
+  "size": 286,
+  "checksum_algorithm": "sha256",
+  "checksum": "850ec710dc97c441bd241efbf03c7fbf5253442fdc9c3b81cdacfc3d3cfdd03d",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file participants.tsv"
+ },
+ {
+  "path": "sub-001/sub-001_electrodes.tsv",
+  "size": 4731,
+  "checksum_algorithm": "sha256",
+  "checksum": "be34a4a643d431841e06634c55a4727a76c6aebafe29203102bfd1763051936e",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file sub-001/sub-001_electrodes.tsv"
+ },
+ {
+  "path": "sub-005/sub-005_electrodes.tsv",
+  "size": 7398,
+  "checksum_algorithm": "sha256",
+  "checksum": "f257202f70557c4ba61f73208ef7634d0c0b4a9a4b326ea1fb563b56cc7bfa1b",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file sub-005/sub-005_electrodes.tsv"
+ },
+ {
+  "path": "sub-012/sub-012_electrodes.tsv",
+  "size": 6175,
+  "checksum_algorithm": "sha256",
+  "checksum": "41ca0706b8dc2f8be5a56b10a16233fbc298f3d31e0281db07610683f666b1a7",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file sub-012/sub-012_electrodes.tsv"
+ },
+ {
+  "path": "vep_atlas.tsv",
+  "size": 6745,
+  "checksum_algorithm": "sha256",
+  "checksum": "a0287b05cf4245f2b77a60732414148484c37da2b015bf8045a8d675a30bfcaf",
+  "source": "EBRAINS dataset c1702a5b-bc8f-486e-a0ee-4758a707ff00, file vep_atlas.tsv"
+ }
+]

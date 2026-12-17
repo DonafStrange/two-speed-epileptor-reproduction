@@ -1,0 +1,12 @@
+# downloaded data, third-party code, environments and generated results are not tracked
+data/
+tvb-epilepsy/
+tvb_legacy/
+gnn_env/
+Notebooks/vep_outputs/
+paper_figures/out/
+paper_figures/*.pkl
+paper_figures/Dres.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
