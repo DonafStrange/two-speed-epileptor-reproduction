@@ -95,3 +95,7 @@ The plan of each test was written down, with a time stamp, before the test was r
 ## Use of AI tools
 
 An AI assistant (Claude, Anthropic) helped write the analysis code and figures. The author checked the analyses and takes responsibility for them.
+
+## Licence
+
+The code in this repository is released under the MIT licence (see `LICENSE`). It does not cover the datasets, the Li et al. 2021 supplementary table, tvb-epilepsy or tvb-data, which keep their own licences and terms (see the data table above). The files in `data_manifests/` are lists of public files and their sizes; `ds003029_listing.xml` and `ds003029_participants.tsv` come from the CC0 OpenNeuro dataset ds003029.
