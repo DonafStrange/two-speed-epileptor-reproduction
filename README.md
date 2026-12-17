@@ -2,12 +2,12 @@
 
 Code to reproduce the results, figures and tables of the paper
 
-> **Fast synaptic coupling gives the Epileptor network fewer seizure generators but no clinical advantage: a multicentre test against data-only baselines, with robustness analyses.**
-> Aftab Anwar (manuscript under review).
+> **Fewer seizure generators, no clinical gain: a multicentre test of a two-speed Epileptor network.**
+> Aftab Anwar (manuscript under review; preprint submitted to medRxiv).
 
 The paper adds a fast, saturating synaptic coupling to the Epileptor network used in the Virtual Epileptic Patient (VEP), fits it to intracranial EEG recruitment times in 82 patients from two public datasets (HUP and ds003029), and compares it with the original slow coupling and with data-only rules for localisation, surgical outcome and next-seizure prediction. Notebook 19 adds the robustness and identifiability analyses requested in review.
 
-This repository holds **code only**: notebooks, scripts, environment specifications and the lists of data files used. No patient data and no computed results are stored here. Every result is recomputed from the public data, and every per-patient result is cached on disk as it is computed, so runs can be stopped and resumed.
+This repository holds the code (notebooks, scripts, environment specifications and the lists of data files used) and, in [`supplementary_data/`](supplementary_data/), the paper's supplementary result tables. No patient recordings are stored here. Every result is recomputed from the public data, and every per-patient result is cached on disk as it is computed, so runs can be stopped and resumed.
 
 ## What reproduces what
 
@@ -87,6 +87,10 @@ SUBS=$(ls ../Notebooks/vep_outputs/hup_contact/contacts | sed 's/\.json$//' | pa
 In `out/`, `fig1_model_example.png` is the paper's Figure 2 and `fig2_design.png` its Figure 1; the others match their numbers.
 
 Figures 7–9 and Table 7 are written by notebook 19 to `Notebooks/vep_outputs/robustness/figures/`.
+
+## Supplementary data
+
+[`supplementary_data/`](supplementary_data/) holds the 13 CSV result tables behind the paper's figures and tables (S01–S13), with a [README](supplementary_data/README.txt) describing each file and its columns. They are the same tables submitted to medRxiv as the paper's supplementary file. Patient IDs are the public, de-identified subject IDs of the source datasets. Running the notebooks regenerates them.
 
 ## Analysis plans
 
