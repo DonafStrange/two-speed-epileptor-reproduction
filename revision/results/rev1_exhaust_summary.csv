@@ -1,0 +1,4 @@
+ds,n,greedy_minimal,smaller_exists,undetermined,truncated,with_alt,alt_unique,n_alt_med,n_alt_max,core_frac_med,soz_range_med,greedy_recheck_ok,greedy_recheck_n
+HUP,52,37,14,1,3,50,19,2.0,20.0,0.0,0.0,49,49
+ds003029,30,25,5,0,1,30,23,1.0,18.0,1.0,0.0,29,29
+all,82,62,19,1,4,80,42,1.0,20.0,1.0,0.0,78,78
