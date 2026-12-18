@@ -91,7 +91,7 @@ Figures 7–9 and Table 7 are written by notebook 19 to `Notebooks/vep_outputs/r
 
 ## Supplementary data
 
-[`supplementary_data/`](supplementary_data/) holds the 13 CSV result tables behind the paper's figures and tables (S01–S13), with a [README](supplementary_data/README.txt) describing each file and its columns. They are the same tables submitted to medRxiv as the paper's supplementary file. Patient IDs are the public, de-identified subject IDs of the source datasets. Running the notebooks regenerates them.
+[`supplementary_data/`](supplementary_data/) holds the 19 CSV result tables behind the paper's figures and tables (S01–S19), with a [README](supplementary_data/README.txt) describing each file and its columns. They are the same tables submitted to medRxiv as the paper's supplementary file. Patient IDs are the public, de-identified subject IDs of the source datasets. Running the notebooks regenerates them.
 
 ## Analysis plans
 

@@ -1,6 +1,6 @@
 Supplementary data for:
 "Fewer seizure generators, no clinical gain: a multicentre test of a two-speed Epileptor network"
-Aftab Anwar (independent researcher)
+Aftab Anwar and Navaid Zafar Rizvi
 
 Result tables (CSV) behind the figures and tables of the manuscript. Patient IDs are the
 public, de-identified subject IDs of the source datasets (OpenNeuro ds004100 "sub-HUPxxx",
@@ -21,6 +21,14 @@ S10  Robustness: per patient and variant results (gm = minimal generator contact
 S11  Robustness: pooled outcome AUC per variant
 S12  Cross-seizure stability of generator sets (model vs earliest-onset rules)
 S13  Hierarchical (pooled-seizure) fits vs single-seizure fits, per patient
+S14  Model checks: per dataset and variant medians (coupling form, activation, shuffled networks; Table S3)
+S15  Model checks: per patient and variant results (gm = minimal generator contacts)
+S16  Model checks: pooled outcome AUC per variant
+S17  Exhaustive search for the minimal set, per patient (greedy size, smallest feasible size, number of
+     equally good sets, contacts common to all, range of SOZ overlap)
+S18  Pooled outcome readouts: one- and two-sided and Holm-corrected p, PR-AUC, sensitivity, specificity,
+     PPV, NPV, calibration, Brier score, sample size for 80% power (Table S2)
+S19  Next-seizure prediction, HUP: recruited channels (F1), order (Spearman rho) and timing, per patient
 
 Abbreviations: gens = number of generators; err = recruitment-time fit error (s);
 jac = Jaccard overlap with the paper fit; soz_min / soz_early = fraction of model generators /
