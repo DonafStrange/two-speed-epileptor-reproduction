@@ -1,7 +1,7 @@
 """LaTeX body for Supplementary Table S3 (model form and network checks; python3 -I). args: STATS_DIR OUT_TEX"""
 import sys, pandas as pd, numpy as np
 from scipy.stats import wilcoxon
-S = sys.argv[1]; T = pd.read_csv(S + "/rev1_patients.csv"); O = pd.read_csv(S + "/rev1_outcome.csv").set_index("var")
+S = sys.argv[1]; T = pd.read_csv(S + "/checks_patients.csv"); O = pd.read_csv(S + "/checks_outcome.csv").set_index("var")
 P = T[T["var"] == "paper"].set_index(["ds", "sub"])
 LAB = {"paper": "Main model (tanh, $\\Kf=11.8$, $U_{\\max}=1$)", "M-lin0.3": "Linear, $\\Kf=0.3$", "M-lin1": "Linear, $\\Kf=1$", "M-lin3": "Linear, $\\Kf=3$",
        "M-umax0.5": "Ceiling $U_{\\max}=0.5$", "M-umax2": "Ceiling $U_{\\max}=2$", "A-theta-1": "Activation threshold $-1$", "A-theta0": "Activation threshold 0",

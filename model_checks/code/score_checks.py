@@ -1,10 +1,10 @@
-"""Score the revision-1 model checks (python3 -I). args: VEP_OUTPUTS OUT_DIR
-Variants (rev1.py): coupling form (M-lin*, M-umax*), activation (A-*), node-label-permuted networks (N-perm*),
+"""Score the model checks (python3 -I). args: VEP_OUTPUTS OUT_DIR
+Variants (model_checks.py): coupling form (M-lin*, M-umax*), activation (A-*), node-label-permuted networks (N-perm*),
 and the exhaustive minimal-set search (E-exhaust). Reference = the paper's own fits (fast / fast_min).
-Writes rev1_patients.csv, rev1_summary.csv, rev1_outcome.csv, rev1_exhaust.csv, rev1_exhaust_summary.csv."""
+Writes checks_patients.csv, checks_summary.csv, checks_outcome.csv, checks_exhaust.csv, checks_exhaust_summary.csv."""
 import sys, os, glob, json, pickle, numpy as np, pandas as pd
 from scipy.stats import wilcoxon
-V, OUT = sys.argv[1], sys.argv[2]; os.makedirs(OUT, exist_ok=True); THR = -2.05; R = V + "/revision1/runs"
+V, OUT = sys.argv[1], sys.argv[2]; os.makedirs(OUT, exist_ok=True); THR = -2.05; R = V + "/model_checks/runs"
 def ld(f): return pickle.load(open(f, "rb"), encoding="latin1")
 def jac(a, b):
     a, b = set(a), set(b); return len(a & b) / len(a | b) if (a or b) else 1.0
@@ -69,8 +69,8 @@ for ds, cd, fd in REG:
                           core=int((freq == 1).sum()) if ks else np.nan, core_frac=(freq == 1).mean() if ks and len(freq) else np.nan,
                           contacts_in_any=len(memb) if ks else np.nan, soz_range=(max(sozf) - min(sozf)) if ks and sozf else np.nan,
                           greedy_feasible_recheck=(greedy_ok[0] <= lim + 1e-12) if greedy_ok else np.nan))
-T = pd.DataFrame(rows); T.to_csv(OUT + "/rev1_patients.csv", index=False)
-X = pd.DataFrame(erows); X.to_csv(OUT + "/rev1_exhaust.csv", index=False)
+T = pd.DataFrame(rows); T.to_csv(OUT + "/checks_patients.csv", index=False)
+X = pd.DataFrame(erows); X.to_csv(OUT + "/checks_exhaust.csv", index=False)
 
 paper = T[T["var"] == "paper"].set_index(["ds", "sub"])
 summ = []
@@ -89,7 +89,7 @@ for ds in ["HUP", "ds003029", "all"]:
                          more_gens=int((dg > 0).sum()), fewer_gens=int((dg < 0).sum()), jac_med=Q.jac_paper.median(), jac_mean=Q.jac_paper.mean(),
                          soz_min=L.soz_min.mean(), soz_early=L.soz_early.mean(), chance=L.chance.mean(), better=int((d > 0).sum()),
                          worse=int((d < 0).sum()), p_model_gt_early=p))
-S = pd.DataFrame(summ); S.to_csv(OUT + "/rev1_summary.csv", index=False)
+S = pd.DataFrame(summ); S.to_csv(OUT + "/checks_summary.csv", index=False)
 
 # outcome: 'few full-fit generators in SOZ' -> failure (the paper's best readout), pooled within-dataset permutation
 rng = np.random.default_rng(0)
@@ -110,7 +110,7 @@ for v in VARS:
         i = rng.integers(0, len(y), len(y))
         if 0 < y[i].sum() < len(i): bs.append(auc(x[i], y[i]))
     oc.append(dict(var=v, n=len(y), F=int(y.sum()), auc=a, lo=np.percentile(bs, 2.5), hi=np.percentile(bs, 97.5), p=(c + 1) / 10001))
-O = pd.DataFrame(oc); O.to_csv(OUT + "/rev1_outcome.csv", index=False)
+O = pd.DataFrame(oc); O.to_csv(OUT + "/checks_outcome.csv", index=False)
 
 # exhaustive-search summary
 es = []
@@ -122,7 +122,7 @@ for ds in ["HUP", "ds003029", "all"]:
                    alt_unique=int((K.n_alt == 1).sum()), n_alt_med=K.n_alt.median(), n_alt_max=K.n_alt.max(), core_frac_med=K.core_frac.median(),
                    soz_range_med=K.soz_range.median(), greedy_recheck_ok=int((Q.greedy_feasible_recheck == True).sum()),
                    greedy_recheck_n=int(Q.greedy_feasible_recheck.notna().sum())))
-ES = pd.DataFrame(es); ES.to_csv(OUT + "/rev1_exhaust_summary.csv", index=False)
+ES = pd.DataFrame(es); ES.to_csv(OUT + "/checks_exhaust_summary.csv", index=False)
 pd.set_option("display.width", 250); pd.set_option("display.max_columns", 30)
 print(S.round(3).to_string()); print(O.round(3).to_string()); print(ES.round(3).to_string())
 print(T[T.skip != ""].groupby(["var", "skip"]).size())

@@ -1,4 +1,4 @@
-"""Revision-1 model checks (python 2.7, tvb_legacy). Same engine, loss, fit and minimal-EZ rule as notebook 19
+"""Model checks (python 2.7, tvb_legacy). Same engine, loss, fit and minimal-EZ rule as notebook 19
 (robust19.fit_from / min_ez, paper start map); each variant changes one element of the two-speed model.
 
   M-lin0.3    fast coupling without saturation (u = Kf * sum W a), Kf = 0.3;  M-lin1  the same with Kf = 1
@@ -11,7 +11,7 @@
   E-exhaust   exhaustive search over subsets of the paper's full-fit generators, sizes 1..greedy size, against the
               greedy (latest-first) minimal set
 
-usage: rev1.py VARIANT OUT_DIR [WORKERS]   (one variant per call: the engine is configured per process)
+usage: model_checks.py VARIANT OUT_DIR [WORKERS]   (one variant per call: the engine is configured per process)
 """
 from __future__ import print_function, division
 import os, sys, json, pickle, time, itertools

@@ -1,8 +1,8 @@
-"""Figure for the revision-1 model checks (python3 -I). args: STATS_DIR FIG_DIR"""
+"""Figure 10: model checks (python3 -I). args: STATS_DIR FIG_DIR"""
 import sys, os, numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 S, OUT = sys.argv[1], sys.argv[2]; os.makedirs(OUT, exist_ok=True)
-T = pd.read_csv(S + "/rev1_patients.csv"); X = pd.read_csv(S + "/rev1_exhaust.csv")
+T = pd.read_csv(S + "/checks_patients.csv"); X = pd.read_csv(S + "/checks_exhaust.csv")
 P = T[T["var"] == "paper"].set_index(["ds", "sub"])
 GROUP = {"paper": ("Paper model", "#1f1f1f"), "M": ("Coupling form", "#2a6fdb"), "A": ("Activation", "#e08a00"), "N": ("Permuted network", "#8c8c8c")}
 LAB = {"paper": "paper (tanh, Kf 11.8)", "M-lin0.3": "linear, Kf 0.3", "M-lin1": "linear, Kf 1", "M-lin3": "linear, Kf 3",
@@ -40,4 +40,4 @@ for yi, (l, n) in zip(y, cats): b.text(n + 1, yi, "%d / %d" % (n, len(X) if yi >
 b.set_yticks(y); b.set_yticklabels([c[0] for c in cats], fontsize=8.5); b.set_xlim(0, 100); b.set_xlabel("Patients")
 b.set_title("c  Exhaustive search, 82 patients", loc="left", fontsize=10, fontweight="bold")
 for s in ("top", "right"): b.spines[s].set_visible(False)
-plt.tight_layout(); plt.savefig(OUT + "/figR1_model_checks.png", dpi=200); print("saved")
+plt.tight_layout(); plt.savefig(OUT + "/fig10_model_checks.png", dpi=200); print("saved")

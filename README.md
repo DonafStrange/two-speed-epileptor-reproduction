@@ -3,9 +3,9 @@
 Code to reproduce the results, figures and tables of the paper
 
 > **Fewer seizure generators, no clinical gain: a multicentre test of a two-speed Epileptor network.**
-> Aftab Anwar (manuscript under review; preprint submitted to medRxiv).
+> Aftab Anwar and Navaid Zafar Rizvi (preprint).
 
-The paper adds a fast, saturating synaptic coupling to the Epileptor network used in the Virtual Epileptic Patient (VEP), fits it to intracranial EEG recruitment times in 82 patients from two public datasets (HUP and ds003029), and compares it with the original slow coupling and with data-only rules for localisation, surgical outcome and next-seizure prediction. Notebook 19 adds the robustness and identifiability analyses requested in review, and [`revision/`](revision/) adds the model checks and outcome statistics of the second revision.
+The paper adds a fast, saturating synaptic coupling to the Epileptor network used in the Virtual Epileptic Patient (VEP), fits it to intracranial EEG recruitment times in 82 patients from two public datasets (HUP and ds003029), and compares it with the original slow coupling and with data-only rules for localisation, surgical outcome and next-seizure prediction. Notebook 19 adds the robustness and identifiability analyses, and [`model_checks/`](model_checks/) adds the coupling-form, network and search checks and the fuller outcome statistics.
 
 This repository holds the code (notebooks, scripts, environment specifications and the lists of data files used) and, in [`supplementary_data/`](supplementary_data/), the paper's supplementary result tables. No patient recordings are stored here. Every result is recomputed from the public data, and every per-patient result is cached on disk as it is computed, so runs can be stopped and resumed.
 
@@ -18,11 +18,11 @@ This repository holds the code (notebooks, scripts, environment specifications a
 | `Notebooks/16_HUP_Clinical_Test_…` | Network engine (`vepx.py`), fit (`hupfit.py`, `fitpat.py`), region-scale HUP analysis (DK-84, Destrieux-166) |
 | `Notebooks/17_HUP_Contact_Level_Virtual_Patient_…` | Contact-level virtual patients for HUP: fits, minimal EZ, localisation, outcome with resected channels, hidden generator, cross-seizure prediction, $K_f$ scan (Tables 3–4; Figs. 2–4, 6a) |
 | `Notebooks/18_New_Patients_ds003029_and_Pooled_Outcome_…` | ds003029 download (seizure windows only), 14 further HUP patients, pooled outcome test, personalised next-seizure test (Tables 5–6; Figs. 5, 6b) |
-| `Notebooks/19_Robustness_Reviewer_Analyses_…` | Robustness and identifiability: start maps, removal orders, six networks (incl. Granger and distance-based), detection settings, per-seizure and hierarchical fits (Table 7; Figs. 7–9) |
-| [`revision/`](revision/) | Second revision: coupling-form, activation and shuffled-network checks, exhaustive minimal-set search, fuller outcome statistics (Holm, PR-AUC, calibration, sample size), next-seizure split, patient flow (Sections 2.10, 3.4–3.5, 3.9–3.10; Figs. 10 and S1; Tables S2–S3) |
+| `Notebooks/19_Robustness_Analyses_…` | Robustness and identifiability: start maps, removal orders, six networks (incl. Granger and distance-based), detection settings, per-seizure and hierarchical fits (Table 7; Figs. 7–9) |
+| [`model_checks/`](model_checks/) | Coupling-form, activation and shuffled-network checks, exhaustive minimal-set search, fuller outcome statistics (Holm, PR-AUC, calibration, sample size), next-seizure split, patient flow (Sections 2.10, 3.4–3.5, 3.9–3.10; Figs. 10 and S1; Tables S2–S3) |
 | `paper_figures/` | Figures 1–6 from the notebooks' cached results, including the onset features and resected-channel AUCs of Fig. 4c (see below) |
 
-Each notebook writes its own code to `Notebooks/vep_outputs/<name>/code/` with `%%writefile` cells, so the code that produced a result is always next to it. Run the notebooks in the order 12, 15, 16, 17, 18, 19, then the scripts in `revision/` (commands in [its README](revision/README.md)).
+Each notebook writes its own code to `Notebooks/vep_outputs/<name>/code/` with `%%writefile` cells, so the code that produced a result is always next to it. Run the notebooks in the order 12, 15, 16, 17, 18, 19, then the scripts in `model_checks/` (commands in [its README](model_checks/README.md)).
 
 ## 1. Environments
 
@@ -87,7 +87,7 @@ SUBS=$(ls ../Notebooks/vep_outputs/hup_contact/contacts | sed 's/\.json$//' | pa
 
 In `out/`, `fig1_model_example.png` is the paper's Figure 2 and `fig2_design.png` its Figure 1; the others match their numbers.
 
-Figures 7–9 and Table 7 are written by notebook 19 to `Notebooks/vep_outputs/robustness/figures/`. Figure 10, Figure S1 and Tables S2–S3 come from the scripts in [`revision/`](revision/README.md); their outputs are also stored in `revision/results/` and `revision/figures/`.
+Figures 7–9 and Table 7 are written by notebook 19 to `Notebooks/vep_outputs/robustness/figures/`. Figure 10, Figure S1 and Tables S2–S3 come from the scripts in [`model_checks/`](model_checks/README.md); their outputs are also stored in `model_checks/results/` and `model_checks/figures/`.
 
 ## Supplementary data
 

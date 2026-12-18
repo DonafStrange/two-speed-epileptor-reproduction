@@ -1,4 +1,4 @@
-"""Revision 1, B7: patient flow from each public release to every analysis (python3 -I). arg: OUT_PNG
+"""Patient flow from each public release to every analysis (python3 -I). arg: OUT_PNG
 Counts were read from the cached contact files and fits (hup_contact, hup_contact_extra, ds003029_contact) and the
 exclusion notes of notebooks 16-18."""
 import sys, matplotlib
@@ -37,7 +37,7 @@ for x in (62, 81, 99): arrow(70, 51.7, x, 39.6)
 # pooled
 box(20, 10, "Pooled outcome (Table 5): 52 + 25 = 77\n25 not seizure-free", w=36, h=8, bold=True)
 box(56, 10, "Localisation: 52 + 29 = 81", w=24, h=8, bold=True)
-box(92, 10, "Robustness and\nrevision checks: 52 + 30 = 82", w=32, h=8, bold=True)
+box(92, 10, "Robustness and\nmodel checks: 52 + 30 = 82", w=32, h=8, bold=True)
 ax.text(0, 2, "Region scale (30 HUP patients) and the single-patient development fit (Penn sub-PID08) are separate cohorts and not shown.",
         color=INK2, fontsize=7)
 f.savefig(sys.argv[1], dpi=200, bbox_inches="tight"); print("saved", sys.argv[1])

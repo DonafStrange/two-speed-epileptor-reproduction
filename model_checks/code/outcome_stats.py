@@ -1,4 +1,4 @@
-"""Revision 1, B5/B8: fuller statistics for the nine pooled outcome readouts of Table 5 (python3 -I).
+"""Fuller statistics for the nine pooled outcome readouts of Table 5 (python3 -I).
 args: POOLED_PATIENTS_CSV OUT_DIR
 One row per patient, so the patient is the sampling unit throughout.
 Per readout and scope: AUC (checks the paper), one- and two-sided within-dataset permutation p (the paper's size-weighted within-dataset AUC statistic), Holm over the nine

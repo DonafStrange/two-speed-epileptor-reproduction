@@ -1,4 +1,4 @@
-"""Revision 1, B6: next-seizure prediction in HUP split into three targets (python3 -I). args: XSEIZURE_DIR OUT_DIR
+"""Next-seizure prediction in HUP split into three targets (python3 -I). args: XSEIZURE_DIR OUT_DIR
 For each patient with two seizures (both directions, averaged), and each predictor (copy the fitted seizure, slow coupling
 + min. EZ, two-speed + min. EZ, and the two full fits):
   which : F1 of the predicted recruited set against the recruited set of the unseen seizure

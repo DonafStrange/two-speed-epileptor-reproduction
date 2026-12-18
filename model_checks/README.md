@@ -1,9 +1,9 @@
-# Second revision: model checks and outcome statistics
+# Model checks and outcome statistics
 
-Code and results for the analyses added in the second revision of the paper (version 2 of the preprint). The checks cover:
+Code and results for the model checks and fuller outcome statistics of the paper. The checks cover:
 - whether the result depends on the form of the fast coupling or the activation function;
 - whether the network topology matters;
-- whether the greedy minimal generator set (called "minimal EZ" in version 1 and in the code) is really the smallest;
+- whether the greedy minimal generator set (called "minimal EZ" in the code) is really the smallest;
 - fuller statistics for the outcome and next-seizure tests.
 
 They use the 82 scored patients and the same engine, start map, loss, fit and minimal-set rule as notebook 19. They were planned in writing before the runs, but without pre-stated pass criteria, so they are exploratory.
@@ -12,29 +12,29 @@ They use the 82 scored patients and the same engine, start map, loss, fit and mi
 
 | File | What it does | Paper |
 |---|---|---|
-| `code/rev1.py` | Refits one variant for all 82 patients (Python 2.7, `tvb_legacy`). Variants: `M-lin0.3`, `M-lin1`, `M-lin3`, `M-umax0.5`, `M-umax2`, `A-theta-1`, `A-theta0`, `A-step`, `A-soft`, `N-perm1`–`3`, `E-exhaust` | Sections 2.10, 3.9–3.10 |
-| `code/score_rev1.py` | Scores the variants → `results/rev1_*.csv` | Table S3 |
-| `code/fig_rev1.py` | `figures/figR1_model_checks.png` | Fig. 10 |
+| `code/model_checks.py` | Refits one variant for all 82 patients (Python 2.7, `tvb_legacy`). Variants: `M-lin0.3`, `M-lin1`, `M-lin3`, `M-umax0.5`, `M-umax2`, `A-theta-1`, `A-theta0`, `A-step`, `A-soft`, `N-perm1`–`3`, `E-exhaust` | Sections 2.10, 3.9–3.10 |
+| `code/score_checks.py` | Scores the variants → `results/checks_*.csv` | Table S3 |
+| `code/fig_checks.py` | `figures/fig10_model_checks.png` | Fig. 10 |
 | `code/outcome_stats.py` | Two-sided and Holm-corrected p, PR-AUC, sensitivity/specificity/PPV/NPV, calibration, Brier, sample size → `results/outcome_stats.csv` | Section 3.4, Table S2 |
 | `code/next_metrics.py` | Next-seizure prediction split into which channels, order and timing (HUP) → `results/next_seizure_metrics_HUP*.csv` | Section 3.5 |
 | `code/flow_fig.py` | Patient flow → `figures/figS_flow.png` | Fig. S1 |
-| `code/table_outcome_tex.py`, `code/table_rev1_tex.py` | LaTeX bodies of Tables S2 and S3 | Tables S2, S3 |
+| `code/table_outcome_tex.py`, `code/table_checks_tex.py` | LaTeX bodies of Tables S2 and S3 | Tables S2, S3 |
 
 ## Running
 
-Run after notebooks 16–19; `rev1.py` imports notebook 19's `robust19.py` from `Notebooks/vep_outputs/robustness/code/`. From the repository root:
+Run after notebooks 16–19; `model_checks.py` imports notebook 19's `robust19.py` from `Notebooks/vep_outputs/robustness/code/`. From the repository root:
 
 ```bash
 V=$PWD/Notebooks/vep_outputs
 # 13 variants x 82 patients; about 10 h on 11 cores. Each per-patient result is cached, so runs can be resumed.
 for v in M-lin0.3 M-lin1 M-lin3 M-umax0.5 M-umax2 A-theta-1 A-theta0 A-step A-soft N-perm1 N-perm2 N-perm3 E-exhaust; do
-  VEP_OUTPUTS=$V tvb_legacy/bin/python revision/code/rev1.py $v $V/revision1/runs 11
+  VEP_OUTPUTS=$V tvb_legacy/bin/python model_checks/code/model_checks.py $v $V/model_checks/runs 11
 done
-gnn_env/bin/python -I revision/code/score_rev1.py $V $V/revision1/stats
-gnn_env/bin/python -I revision/code/fig_rev1.py $V/revision1/stats $V/revision1/figures
-gnn_env/bin/python -I revision/code/outcome_stats.py $V/new_data_tests/pooled_outcome_patients.csv $V/revision1/stats
-gnn_env/bin/python -I revision/code/next_metrics.py $V/hup_contact/xseizure $V/revision1/stats
-gnn_env/bin/python -I revision/code/flow_fig.py $V/revision1/figures/figS_flow.png
+gnn_env/bin/python -I model_checks/code/score_checks.py $V $V/model_checks/stats
+gnn_env/bin/python -I model_checks/code/fig_checks.py $V/model_checks/stats $V/model_checks/figures
+gnn_env/bin/python -I model_checks/code/outcome_stats.py $V/new_data_tests/pooled_outcome_patients.csv $V/model_checks/stats
+gnn_env/bin/python -I model_checks/code/next_metrics.py $V/hup_contact/xseizure $V/model_checks/stats
+gnn_env/bin/python -I model_checks/code/flow_fig.py $V/model_checks/figures/figS_flow.png
 ```
 
 The permutation tests use fixed seeds; the third decimal of a permutation p can differ from the paper's main tables, which were run separately.
