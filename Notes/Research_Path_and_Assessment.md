@@ -1,4 +1,4 @@
-# Notes: Stage 2 of 3 — the two-speed Epileptor network
+# Research path and assessment: Stage 2 — the two-speed Epileptor network (and Stage 3 in brief)
 
 This repository is the second stage of a three-stage piece of work. Read in this order:
 
@@ -29,7 +29,7 @@ Every test plan was time-stamped before it was run.
 - A minimal-generator search: the fewest generators that reproduce the recorded spread.
 - Robustness: 31 pipeline and coupling variants, shuffled networks and an exhaustive search.
 
-Notebooks 12 and 15–19 and the scripts in `model_checks/` reproduce every result (see the [README](README.md)).
+Notebooks 12 and 15–19 and the scripts in `model_checks/` reproduce every result (see the [README](../README.md)).
 
 ## What was achieved
 

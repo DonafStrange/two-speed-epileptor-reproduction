@@ -4,7 +4,7 @@ Code to reproduce the results, figures and tables of the paper
 
 > **Fewer seizure generators, no clinical gain: a multicentre test of a two-speed Epileptor network** (preprint).
 
-**Where this fits:** this is Stage 2 of a three-stage piece of work (Virtual Epileptic Patient → two-speed Epileptor → [MISEN](https://github.com/DonafStrange/MISEN-receiver-limited-relay)). See **[NOTES.md](NOTES.md)** for what was tested here, what was and was not achieved, and why the next stage was needed.
+**Where this fits:** this is Stage 2 of a three-stage piece of work (Virtual Epileptic Patient → two-speed Epileptor → [MISEN](https://github.com/DonafStrange/MISEN-receiver-limited-relay)). See **[Notes/Research_Path_and_Assessment.md](Notes/Research_Path_and_Assessment.md)** for what was tested here, what was and was not achieved, and why the next stage was needed.
 
 The paper adds a fast, saturating synaptic coupling to the Epileptor network used in the Virtual Epileptic Patient (VEP), fits it to intracranial EEG recruitment times in 82 patients from two public datasets (HUP and ds003029), and compares it with the original slow coupling and with data-only rules for localisation, surgical outcome and next-seizure prediction. Notebook 19 adds the robustness and identifiability analyses, and [`model_checks/`](model_checks/) adds the coupling-form, network and search checks and the fuller outcome statistics.
 
