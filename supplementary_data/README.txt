@@ -1,6 +1,5 @@
 Supplementary data for:
 "Fewer seizure generators, no clinical gain: a multicentre test of a two-speed Epileptor network"
-Aftab Anwar and Navaid Zafar Rizvi
 
 Result tables (CSV) behind the figures and tables of the manuscript. Patient IDs are the
 public, de-identified subject IDs of the source datasets (OpenNeuro ds004100 "sub-HUPxxx",
