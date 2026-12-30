@@ -2,7 +2,7 @@
 
 This repository is the second stage of a three-stage piece of work. Read in this order:
 
-1. **[Virtual-Epileptic-Patient-Project](https://github.com/DonafStrange/Virtual-Epileptic-Patient-Project)**: reproduction of Jirsa's Virtual Epileptic Patient (VEP), patients as graphs, MLP / GCN / GAT localisation, first real-patient tests.
+1. **Virtual Epileptic Patient project** (Stage 1): reproduction of Jirsa's Virtual Epileptic Patient (VEP), patients as graphs, MLP / GCN / GAT localisation, first real-patient tests.
 2. **This repository**: a two-speed Epileptor network, tested on 82 real patients against data-only rules.
 3. **[MISEN-receiver-limited-relay](https://github.com/DonafStrange/MISEN-receiver-limited-relay)**: a reduced excitatory–inhibitory model, built to ask *why* such models fail to predict recruitment.
 
