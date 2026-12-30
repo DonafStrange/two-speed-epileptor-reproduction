@@ -55,3 +55,30 @@ Notebooks 12 and 15–19 and the scripts in `model_checks/` reproduce every resu
 The Epileptor is phenomenological. The fast term folds the local balance of excitation and inhibition into one excitability value and one global gain. It can say *where* the generators are, but not *why* a seizure passes from one region to the next, and not which of its parameters the data can pin down. The identifiability results above suggested the limit may lie in what recruitment times can tell us, not only in the model.
 
 So Stage 3 (**[MISEN](https://github.com/DonafStrange/MISEN-receiver-limited-relay)**) uses a reduced excitatory–inhibitory network model with explicit inhibition. It asks what limits recruitment, and what onset times can and cannot identify.
+
+## Stage 3 in brief: MISEN
+
+MISEN is a reduced excitatory–inhibitory network rate model, inspired by the Wilson–Cowan framework. Each region has three variables:
+- excitation;
+- inhibition;
+- a slow chloride-like variable that weakens inhibition.
+
+Regions are coupled through functional connectivity.
+
+- **Achieved:**
+  - On held-out intracranial EEG, the network improved onset timing. However, MISEN did not beat simple baselines, such as copying the previous seizure or static functional connectivity, and it was not tuned afterwards.
+  - Pre-registered experiments on the frozen equations then showed, within the tested model configurations, that:
+    - recruitment is limited mainly by the **receiving** region's inhibition, relative to the input it receives;
+    - the sender's **rise time** matters only at strong connections;
+    - onset times cannot separate a **weak connection** from a **resistant region**.
+  - A full working draft of the manuscript is in the repository.
+- **Not yet achieved:**
+  - biological validation (these are model results only);
+  - seizure termination;
+  - a clinical or predictive advantage over simpler data-driven approaches.
+
+**Overall, what Stages 2 and 3 point to:** recruitment times alone cannot pin down what drives seizure spread. Further progress needs independent information:
+- the patient's own **structural connectivity**, from diffusion MRI;
+- **stimulation responses** (CCEP/SPES), which probe connections and regional resistance directly.
+
+Full details are in the **[MISEN repository](https://github.com/DonafStrange/MISEN-receiver-limited-relay)**.
